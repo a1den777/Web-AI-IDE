@@ -1,0 +1,97 @@
+.ide-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.ide-btn:hover {
+  background: #1e40af;
+}
+.ide-modal {
+  background: #fff;
+  padding: 40px 32px 32px 32px;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: auto;
+  position: relative;
+  top: 8vh;
+  outline: none;
+  box-shadow: 0 12px 48px rgba(37,99,235,0.16), 0 2px 8px rgba(0,0,0,0.04);
+  transition: box-shadow 0.3s;
+}
+.ide-modal-overlay {
+  background: rgba(0,0,0,0.28);
+  z-index: 1000;
+}
+.modal-close-btn {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 22px;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.modal-close-btn:hover {
+  background: #e0e7ef;
+  color: #1d4ed8;
+  box-shadow: 0 4px 16px rgba(37,99,235,0.12);
+}
+.ide-modal-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #2563eb;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+.ide-modal-content {
+  margin-bottom: 24px;
+}
+.ide-modal-input, .ide-modal-select, .ide-modal-textarea {
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  padding: 10px 16px;
+  font-size: 16px;
+  box-shadow: 0 1px 4px rgba(37,99,235,0.04);
+  margin-bottom: 16px;
+  width: 100%;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+.ide-modal-input:focus, .ide-modal-select:focus, .ide-modal-textarea:focus {
+  border: 1.5px solid #2563eb;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.10);
+  outline: none;
+}
+.ide-modal-btn {
+  background: linear-gradient(90deg, #2563eb 0%, #60a5fa 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 28px;
+  font-weight: 700;
+  font-size: 17px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.10);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+  margin-bottom: 12px;
+}
+.ide-modal-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 100%);
+}
+.ide-modal-btn:active {
+  transform: scale(0.97);
+} 
